@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+/figure1_bernoulli.pdf
+/figure2_scaling.pdf
+/rerun/
